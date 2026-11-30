@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T09:50:17.500Z",
+  "generated_at": "2026-11-30T10:51:36.928Z",
   "from": "2021-12-01",
-  "to": "2026-11-28",
-  "observations": 1824,
+  "to": "2026-11-29",
+  "observations": 1825,
   "switch_date": "2022-07-30",
   "source_observations": {
     "binance_bybit_fixed_venues": 241,
-    "coinalyze_current_universe": 1583
+    "coinalyze_current_universe": 1584
   },
   "validation": {
     "date_gap_count": 0,
