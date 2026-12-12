@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-11T17:33:01.5094178Z",
-  "target_date": "2026-12-10",
-  "latest_observation": "2026-12-10",
-  "observations": 1836,
+  "completed_at": "2026-12-12T17:03:43.9639460Z",
+  "target_date": "2026-12-11",
+  "latest_observation": "2026-12-11",
+  "observations": 1837,
   "date_gap_count": 0,
   "missing_btc_price_row_count": 0
 }
