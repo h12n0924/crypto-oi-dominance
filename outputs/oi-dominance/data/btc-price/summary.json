@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T17:03:43.867586+00:00",
+  "generated_at": "2026-12-13T15:45:48.877206+00:00",
   "from": "2021-12-01",
-  "to": "2026-12-11",
-  "requested_from": "2026-12-08",
-  "requested_to": "2026-12-11",
+  "to": "2026-12-12",
+  "requested_from": "2026-12-09",
+  "requested_to": "2026-12-12",
   "incremental_merge": true,
-  "observations": 1837,
+  "observations": 1838,
   "price_definition": "Binance BTCUSDT spot daily close (UTC)",
   "unverified_checksums": 0
 }

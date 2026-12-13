@@ -1836,3 +1836,4 @@ date,btc_price_usd,source_url,checksum_ok
 2026-12-09,50433.05,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1d/BTCUSDT-1d-2026-12-09.zip,True
 2026-12-10,46920.25,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1d/BTCUSDT-1d-2026-12-10.zip,True
 2026-12-11,46962.88,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1d/BTCUSDT-1d-2026-12-11.zip,True
+2026-12-12,47625.38,https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1d/BTCUSDT-1d-2026-12-12.zip,True
